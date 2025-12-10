@@ -130,7 +130,7 @@ const FilterSidebar: React.FC = () => {
 
 
       <div className="space-y-4">
-        <h3 className="text-lg font-bold text-gray-900">Color</h3>
+        <h3 className="text-lg font-bold text-gray-900">Brand</h3>
         {brandItems.map(renderCheckbox)}
       </div>
     </div>
